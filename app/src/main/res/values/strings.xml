@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Carteira_Virtual</string>
+    <string-array name="moedas">
+        <item>BRL</item>
+        <item>USD</item>
+        <item>BTC</item>
+    </string-array>
+</resources>
